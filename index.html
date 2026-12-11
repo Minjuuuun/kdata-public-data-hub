@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KData Public Data Hub — Open Government Data Directories, MCP Servers &amp; Datasets</title>
+<meta name="description" content="One portal for 11 public-data directories (UK visa sponsors, US H-1B, scholarships, tenders, SEC Form D, clinical trials, FDA recalls, NPI healthcare, World Bank, Federal Register, AusTender), 6 open-source MCP servers, Gumroad data packs and Apify actors.">
+<link rel="canonical" href="https://minjuuuun.github.io/kdata-public-data-hub/">
+<style>
+:root{--bg:#faf9f6;--surface:#fff;--ink:#111827;--muted:#4b5563;--border:#e5e7eb;--accent:#0f5132;--soft:#ecfdf5}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 28px}h1{font-size:clamp(28px,4vw,42px);letter-spacing:-.02em;margin:0 0 12px}header p{max-width:680px;color:var(--muted);font-size:18px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.chip{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;padding-bottom:48px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:18px}.card p{margin:0;color:var(--muted);font-size:15px}.row{display:flex;gap:8px;align-items:center;font-size:12px}
+.cat{color:var(--muted)}.b{padding:2px 8px;border-radius:6px;font-weight:600}.b.live{background:var(--soft);color:var(--accent)}.b.soon{background:#f3f4f6;color:#6b7280}
+.go{margin-top:auto;font-weight:600;font-size:14px}pre{background:#f6f5f1;border:1px solid var(--border);border-radius:8px;padding:10px;overflow:auto;font-size:12px;margin:0}
+.copy{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:8px;padding:8px 12px;font-weight:600;cursor:pointer}.copy:hover{background:var(--soft)}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:14px;background:var(--surface)}.hide{display:none}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "KData Public Data Directories", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://minjuuuun.github.io/uk-visa-sponsors-directory/", "name": "UK Visa Sponsors"}, {"@type": "ListItem", "position": 2, "url": "https://minjuuuun.github.io/us-h1b-sponsors-directory/", "name": "US H-1B Sponsors & Salaries"}, {"@type": "ListItem", "position": 3, "url": "https://minjuuuun.github.io/global-scholarships-directory/", "name": "Global Scholarships"}, {"@type": "ListItem", "position": 4, "url": "https://minjuuuun.github.io/uk-public-tenders-directory/", "name": "UK Public Tenders"}, {"@type": "ListItem", "position": 5, "url": "https://minjuuuun.github.io/us-startup-funding-formd-directory/", "name": "US Startup Funding (SEC Form D)"}, {"@type": "ListItem", "position": 6, "url": "https://minjuuuun.github.io/us-clinical-trials-directory/", "name": "US Clinical Trials"}, {"@type": "ListItem", "position": 7, "url": "https://minjuuuun.github.io/us-fda-recalls-devices-directory/", "name": "US FDA Recalls & Devices"}, {"@type": "ListItem", "position": 8, "url": "https://minjuuuun.github.io/us-npi-healthcare-directory/", "name": "US NPI Healthcare Providers"}, {"@type": "ListItem", "position": 9, "url": "https://minjuuuun.github.io/world-bank-tenders-directory/", "name": "World Bank Procurement"}, {"@type": "ListItem", "position": 10, "url": "https://minjuuuun.github.io/us-federal-regulations-directory/", "name": "US Federal Register"}, {"@type": "ListItem", "position": 11, "url": "https://minjuuuun.github.io/australia-tenders-directory/", "name": "Australia AusTender"}]}</script></head>
+<body><header><div class="wrap"><h1>Public Data Hub</h1>
+<p>Searchable directories built from official government datasets, plus open-source MCP servers, cleaned data packs and API actors. Free to browse. Updated 2026-12-11.</p></div></header>
+<main class="wrap"><div class="chips" role="group" aria-label="Filter by category"><button class="chip on" data-f="all">All</button><button class="chip" data-f="Education">Education</button><button class="chip" data-f="Finance">Finance</button><button class="chip" data-f="Government &amp; Law">Government &amp; Law</button><button class="chip" data-f="Health &amp; Science">Health &amp; Science</button><button class="chip" data-f="Immigration &amp; Jobs">Immigration &amp; Jobs</button><button class="chip" data-f="Procurement">Procurement</button><button class="chip" data-f="MCP Servers">MCP Servers</button><button class="chip" data-f="Data Packs &amp; Actors">Data Packs &amp; Actors</button></div>
+<section class="grid" id="grid"><article class="card" data-cat="Immigration &amp; Jobs"><div class="row"><span class="b live">Live</span><span class="cat">Immigration &amp; Jobs</span></div><h3><a href="https://minjuuuun.github.io/uk-visa-sponsors-directory/" rel="noopener">UK Visa Sponsors</a></h3><p>127,385 licensed UK employers from the Home Office sponsor register.</p><a class="go" href="https://minjuuuun.github.io/uk-visa-sponsors-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="Immigration &amp; Jobs"><div class="row"><span class="b live">Live</span><span class="cat">Immigration &amp; Jobs</span></div><h3><a href="https://minjuuuun.github.io/us-h1b-sponsors-directory/" rel="noopener">US H-1B Sponsors &amp; Salaries</a></h3><p>21,160 US employers with H-1B LCA wage data.</p><a class="go" href="https://minjuuuun.github.io/us-h1b-sponsors-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="Education"><div class="row"><span class="b live">Live</span><span class="cat">Education</span></div><h3><a href="https://minjuuuun.github.io/global-scholarships-directory/" rel="noopener">Global Scholarships</a></h3><p>344 DAAD and Erasmus Mundus programmes by country and degree.</p><a class="go" href="https://minjuuuun.github.io/global-scholarships-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="Procurement"><div class="row"><span class="b live">Live</span><span class="cat">Procurement</span></div><h3><a href="https://minjuuuun.github.io/uk-public-tenders-directory/" rel="noopener">UK Public Tenders</a></h3><p>Last-30-day UK public contract notices by buyer and region.</p><a class="go" href="https://minjuuuun.github.io/uk-public-tenders-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="Finance"><div class="row"><span class="b live">Live</span><span class="cat">Finance</span></div><h3><a href="https://minjuuuun.github.io/us-startup-funding-formd-directory/" rel="noopener">US Startup Funding (SEC Form D)</a></h3><p>Recent SEC Form D private offerings by industry.</p><a class="go" href="https://minjuuuun.github.io/us-startup-funding-formd-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="Health &amp; Science"><div class="row"><span class="b live">Live</span><span class="cat">Health &amp; Science</span></div><h3><a href="https://minjuuuun.github.io/us-clinical-trials-directory/" rel="noopener">US Clinical Trials</a></h3><p>1,000 recruiting industry-sponsored studies from ClinicalTrials.gov.</p><a class="go" href="https://minjuuuun.github.io/us-clinical-trials-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="Health &amp; Science"><div class="row"><span class="b live">Live</span><span class="cat">Health &amp; Science</span></div><h3><a href="https://minjuuuun.github.io/us-fda-recalls-devices-directory/" rel="noopener">US FDA Recalls &amp; Devices</a></h3><p>598 FDA food/drug/device recalls and 500 recent 510(k) clearances.</p><a class="go" href="https://minjuuuun.github.io/us-fda-recalls-devices-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="Health &amp; Science"><div class="row"><span class="b live">Live</span><span class="cat">Health &amp; Science</span></div><h3><a href="https://minjuuuun.github.io/us-npi-healthcare-directory/" rel="noopener">US NPI Healthcare Providers</a></h3><p>2,400 US hospitals, clinics, dental and pharmacies across 20 states.</p><a class="go" href="https://minjuuuun.github.io/us-npi-healthcare-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="Procurement"><div class="row"><span class="b live">Live</span><span class="cat">Procurement</span></div><h3><a href="https://minjuuuun.github.io/world-bank-tenders-directory/" rel="noopener">World Bank Procurement</a></h3><p>1,000 World Bank procurement notices across 112 countries.</p><a class="go" href="https://minjuuuun.github.io/world-bank-tenders-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="Government &amp; Law"><div class="row"><span class="b live">Live</span><span class="cat">Government &amp; Law</span></div><h3><a href="https://minjuuuun.github.io/us-federal-regulations-directory/" rel="noopener">US Federal Register</a></h3><p>406 US Federal Register rules, proposed rules and executive orders.</p><a class="go" href="https://minjuuuun.github.io/us-federal-regulations-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="Procurement"><div class="row"><span class="b live">Live</span><span class="cat">Procurement</span></div><h3><a href="https://minjuuuun.github.io/australia-tenders-directory/" rel="noopener">Australia AusTender</a></h3><p>1,000 Australian Government contract notices across 82 agencies.</p><a class="go" href="https://minjuuuun.github.io/australia-tenders-directory/" rel="noopener">Open directory →</a></article><article class="card" data-cat="MCP Servers"><div class="row"><span class="b live">MIT</span><span class="cat">MCP Servers</span></div><h3><a href="https://github.com/Minjuuuun/kdata-b2b-mcp-server" rel="noopener">KData B2B MCP Server</a></h3><p>11 tools: visa sponsors, tenders, scholarships, Form D and more.</p><pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;kdata-b2b-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/kdata-b2b-mcp-server&quot;
+      ]
+    }
+  }
+}</code></pre><button class="copy" type="button" data-copy="{
+  &quot;mcpServers&quot;: {
+    &quot;kdata-b2b-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/kdata-b2b-mcp-server&quot;
+      ]
+    }
+  }
+}">Copy MCP config</button></article><article class="card" data-cat="MCP Servers"><div class="row"><span class="b live">MIT</span><span class="cat">MCP Servers</span></div><h3><a href="https://github.com/Minjuuuun/public-tenders-mcp-server" rel="noopener">Public Tenders MCP Server</a></h3><p>Search public tenders and scholarships from your AI assistant.</p><pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;public-tenders-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/public-tenders-mcp-server&quot;
+      ]
+    }
+  }
+}</code></pre><button class="copy" type="button" data-copy="{
+  &quot;mcpServers&quot;: {
+    &quot;public-tenders-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/public-tenders-mcp-server&quot;
+      ]
+    }
+  }
+}">Copy MCP config</button></article><article class="card" data-cat="MCP Servers"><div class="row"><span class="b live">MIT</span><span class="cat">MCP Servers</span></div><h3><a href="https://github.com/Minjuuuun/domain-seo-audit-mcp-server" rel="noopener">Domain SEO Audit MCP Server</a></h3><p>Domain and on-page SEO audits as MCP tools.</p><pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;domain-seo-audit-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/domain-seo-audit-mcp-server&quot;
+      ]
+    }
+  }
+}</code></pre><button class="copy" type="button" data-copy="{
+  &quot;mcpServers&quot;: {
+    &quot;domain-seo-audit-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/domain-seo-audit-mcp-server&quot;
+      ]
+    }
+  }
+}">Copy MCP config</button></article><article class="card" data-cat="MCP Servers"><div class="row"><span class="b live">MIT</span><span class="cat">MCP Servers</span></div><h3><a href="https://github.com/Minjuuuun/us-healthcare-fda-trials-mcp-server" rel="noopener">US Healthcare &amp; FDA MCP Server</a></h3><p>3 data tools: openFDA recalls &amp; 510(k), ClinicalTrials.gov, and US NPI.</p><pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;us-healthcare-fda-trials-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/us-healthcare-fda-trials-mcp-server&quot;
+      ]
+    }
+  }
+}</code></pre><button class="copy" type="button" data-copy="{
+  &quot;mcpServers&quot;: {
+    &quot;us-healthcare-fda-trials-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/us-healthcare-fda-trials-mcp-server&quot;
+      ]
+    }
+  }
+}">Copy MCP config</button></article><article class="card" data-cat="MCP Servers"><div class="row"><span class="b live">MIT</span><span class="cat">MCP Servers</span></div><h3><a href="https://github.com/Minjuuuun/global-company-registries-mcp-server" rel="noopener">Global Company Registries MCP Server</a></h3><p>4 data tools: UK Companies House, France SIRENE, SEC Form D, dissolved LLCs.</p><pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;global-company-registries-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/global-company-registries-mcp-server&quot;
+      ]
+    }
+  }
+}</code></pre><button class="copy" type="button" data-copy="{
+  &quot;mcpServers&quot;: {
+    &quot;global-company-registries-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/global-company-registries-mcp-server&quot;
+      ]
+    }
+  }
+}">Copy MCP config</button></article><article class="card" data-cat="MCP Servers"><div class="row"><span class="b live">MIT</span><span class="cat">MCP Servers</span></div><h3><a href="https://github.com/Minjuuuun/us-uk-visa-sponsors-mcp-server" rel="noopener">US &amp; UK Visa Sponsors MCP Server</a></h3><p>3 data tools: US H-1B salaries, UK visa sponsors, and visa processing times.</p><pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;us-uk-visa-sponsors-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/us-uk-visa-sponsors-mcp-server&quot;
+      ]
+    }
+  }
+}</code></pre><button class="copy" type="button" data-copy="{
+  &quot;mcpServers&quot;: {
+    &quot;us-uk-visa-sponsors-mcp-server&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;github:Minjuuuun/us-uk-visa-sponsors-mcp-server&quot;
+      ]
+    }
+  }
+}">Copy MCP config</button></article><article class="card" data-cat="Data Packs &amp; Actors"><div class="row"><span class="b live">$19</span><span class="cat">Data Packs &amp; Actors</span></div><h3><a href="https://kdataworks.gumroad.com/l/oggwhz" rel="noopener">UK Visa Sponsors clean CSV (127,385 companies)</a></h3><p>Cleaned CSV, ready for CRM and outreach.</p><a class="go" href="https://kdataworks.gumroad.com/l/oggwhz" rel="noopener">Get it on Gumroad →</a></article><article class="card" data-cat="Data Packs &amp; Actors"><div class="row"><span class="b live">Apify</span><span class="cat">Data Packs &amp; Actors</span></div><h3><a href="https://apify.com/kdata-works" rel="noopener">kdata-works on Apify Store</a></h3><p>Pay-per-event scrapers and API actors for the same public datasets.</p><a class="go" href="https://apify.com/kdata-works" rel="noopener">Browse actors →</a></article></section></main>
+<footer><div class="wrap"><p>Data comes from official public sources under their open licences (UK Open Government Licence v3.0, US public domain, EU reuse terms). Not legal or immigration advice. Maintained by <a href="https://apify.com/kdata-works" rel="noopener">kdata-works</a> · <a href="https://kdataworks.gumroad.com" rel="noopener">Gumroad store</a> · <a href="https://github.com/Minjuuuun" rel="noopener">GitHub</a></p></div></footer>
+<script>
+document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
+document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');var f=c.dataset.f;
+document.querySelectorAll('.card').forEach(function(k){k.classList.toggle('hide',f!=='all'&&k.dataset.cat!==f)});})});
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+var t=b.dataset.copy;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy MCP config'},1500)});})});
+</script></body></html>
